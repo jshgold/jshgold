@@ -56,6 +56,7 @@
 <div align="center">
 
 <a href="https://github.com/jshgold"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://velog.io/@devho93/posts"><img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white" /></a>
 
 </div>
 
